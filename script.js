@@ -1,5 +1,5 @@
 <!-- JAVASCRIPT -->
-    <script>
+
 
     // MOBILE NAVIGATION
     const menuToggle = document.querySelector(".menu-toggle");
@@ -76,7 +76,7 @@
 
     messageForm.addEventListener("submit", function (event) {
 
-        event.preventDefault();
+        e.preventDefault();
 
         formNote.textContent = "Your message has been submitted successfully!";
         formNote.style.color = "green";
@@ -84,5 +84,3 @@
         messageForm.reset();
 
     });
-
-    </script>

@@ -107,6 +107,7 @@ body {
 
 .menu-toggle {
     display: none;
+    cursor: pointer;
 }
 
 
@@ -735,6 +736,7 @@ footer {
         border-radius: 6px;
         padding: 8px 11px;
         font-size: 17px;
+        cursor: pointer;
     }
 
     .more {
