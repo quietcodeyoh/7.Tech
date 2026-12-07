@@ -1,7 +1,4 @@
-<!-- JAVASCRIPT -->
-
-
-    // MOBILE NAVIGATION
+     // MOBILE NAVIGATION
     const menuToggle = document.querySelector(".menu-toggle");
     const nav = document.querySelector(".nav");
 
