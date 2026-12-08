@@ -25,7 +25,6 @@
 
     });
 
-
     // ACTIVE NAVIGATION LINK
     const navLinks = document.querySelectorAll(".nav a");
 
@@ -43,7 +42,6 @@
         });
 
     });
-
 
     // SMOOTH SCROLLING
     document.querySelectorAll('a[href^="#"]').forEach(function (link) {
@@ -66,8 +64,7 @@
 
     });
 
-
-    // CONTACT FORM MESSAGE
+    // FORM SUBMISSION
     const messageForm = document.getElementById("messageForm");
     const formNote = document.getElementById("formNote");
 

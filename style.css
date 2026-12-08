@@ -88,6 +88,11 @@ body {
     margin-left: auto;
 }
 
+.nav a.active {
+    color: #13a978;
+    border-bottom: 2px solid #13a978;
+}
+
 .nav a {
     font-size: 11px;
     font-weight: 700;
@@ -240,6 +245,7 @@ body {
     top: 35px;
     left: 15px;
     background: #8ba49a;
+    filter: drop-shadow(0 0 12px rgba(3, 50, 34, 0.65))
 }
 
 .bubble-b {
@@ -247,6 +253,7 @@ body {
     height: 70px;
     right: 35px;
     top: 135px;
+    filter: drop-shadow(0 0 12px rgba(3, 50, 34, 0.65));
 }
 
 .bubble-c {
@@ -254,6 +261,32 @@ body {
     height: 115px;
     bottom: 20px;
     left: 0;
+    filter: drop-shadow(0 0 12px rgba(3, 50, 34, 0.65));
+}
+
+.bubble-small1 {
+    width: 40px;
+    height: 40px;
+    top: 100px;
+    left: 110px;
+    filter: drop-shadow(0 0 12px rgba(3, 50, 34, 0.65));
+}
+
+.bubble-small2 {
+    width: 40px;
+    height: 40px;
+    top: 220px;
+    right: 50px;
+    background: #8ba49a;
+    filter: drop-shadow(0 0 12px rgba(3, 50, 34, 0.65));
+}
+
+.bubble-small3 {
+    width: 40px;
+    height: 40px;
+    bottom: 100px;
+    left: -40px;
+    filter: drop-shadow(0 0 12px rgba(3, 50, 34, 0.65));
 }
 
 .role {
@@ -265,6 +298,7 @@ body {
     color: var(--green);
     box-shadow: 0 3px 10px #0005;
     font-size: 16px;
+    filter: drop-shadow(0 0 12px rgba(3, 50, 34, 0.65));
 }
 
 .role-web {
@@ -357,7 +391,7 @@ body {
     object-position: Top;
     display: block;
     transform: translateX(-100px);
-    filter: drop-shadow(0 0 12px rgba(3, 50, 34, 0.65));
+    filter: drop-shadow(0 0 20px rgba(3, 50, 34, 0.65));
 }
 
 .my-line {
@@ -375,7 +409,7 @@ body {
 .section-heading {
     margin: 0 0 22px 40px;
     color: var(--green);
-    transform: translateY(-50px);
+    transform: translateY(-70px);
 }
 
 .section-heading h2,
@@ -394,6 +428,7 @@ body {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 22px 30px;
+    transform: translateY(-70px);
 }
 
 .project-card {
@@ -693,202 +728,4 @@ footer {
     color: #fff;
     padding: 17px;
     font-size: 12px;
-}
-
-
-/* TABLET RESPONSIVE */
-@media (max-width: 850px) {
-
-    .site-header {
-        gap: 15px;
-        padding: 0 4%;
-    }
-
-    .search-wrap {
-        display: none;
-    }
-
-    .nav {
-        gap: 4px;
-    }
-
-    .nav a {
-        padding: 8px 10px;
-        font-size: 10px;
-    }
-
-    .about {
-        gap: 20px;
-    }
-
-    .project-card {
-        grid-template-columns: 1fr;
-    }
-
-    .project-card img {
-        height: 150px;
-    }
-
-    .project-info {
-        padding: 5px;
-    }
-
-}
-
-
-/* MOBILE RESPONSIVE */
-@media (max-width: 620px) {
-
-    .site-header {
-        height: 62px;
-    }
-
-    .menu-toggle {
-        display: block;
-        margin-left: auto;
-        border: 0;
-        background: var(--green);
-        color: #fff;
-        border-radius: 6px;
-        padding: 8px 11px;
-        font-size: 17px;
-        cursor: pointer;
-    }
-
-    .more {
-        display: none;
-    }
-
-    .nav {
-        display: none;
-        position: absolute;
-        top: 62px;
-        left: 0;
-        right: 0;
-        background: #e9e9e9;
-        padding: 15px;
-        box-shadow: 0 8px 12px #0002;
-        flex-direction: column;
-        align-items: stretch;
-    }
-
-    .nav.show {
-        display: flex;
-    }
-
-    .nav a {
-        text-align: center;
-    }
-
-    .section {
-        padding: 65px 20px;
-    }
-
-    .hero {
-        min-height: 520px;
-    }
-
-    .hero h1 {
-        font-size: 64px;
-        letter-spacing: -3px;
-        margin-bottom: 35px;
-    }
-
-    .hero-bottom {
-        align-items: flex-start;
-        flex-direction: column;
-    }
-
-    .hero-bottom p {
-        font-size: 14px;
-    }
-
-    .explore-btn {
-        width: 100%;
-    }
-
-    .about {
-        grid-template-columns: 1fr;
-        gap: 20px;
-    }
-
-    .about-visual {
-        height: 390px;
-        max-width: 420px;
-        width: 100%;
-        margin: auto;
-    }
-
-    .profile-photo {
-        height: 330px;
-        width: 210px;
-    }
-
-    .role {
-        font-size: 12px;
-        padding: 9px 13px;
-    }
-
-    .role-web {
-        right: 0;
-    }
-
-    .role-network {
-        right: 0;
-    }
-
-    .about-copy h2 {
-        font-size: 30px;
-    }
-
-    .about-description {
-        font-size: 15px;
-    }
-
-    .project-grid,
-    .skills-grid,
-    .contact {
-        grid-template-columns: 1fr;
-    }
-
-    .section-heading {
-        margin-left: 0;
-    }
-
-    .skills-heading {
-        margin-left: 0;
-    }
-
-    .skill {
-        margin: 8px 0;
-        grid-template-columns: 85px 1fr 38px;
-        gap: 7px;
-    }
-
-    .contact {
-        gap: 22px;
-    }
-
-    .contact-details {
-        padding: 0;
-    }
-
-    .socials {
-        justify-content: center;
-        flex-wrap: wrap;
-    }
-
-    .socials strong {
-        font-size: 23px;
-        margin-left: 5px;
-    }
-
-    .message-form {
-        padding: 22px 17px;
-    }
-
-    .form-row {
-        grid-template-columns: 1fr;
-    }
-
 }
