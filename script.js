@@ -70,7 +70,7 @@
 
     messageForm.addEventListener("submit", function (event) {
 
-        e.preventDefault();
+        event.preventDefault();
 
         formNote.textContent = "Your message has been submitted successfully!";
         formNote.style.color = "green";
