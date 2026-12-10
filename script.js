@@ -20,9 +20,7 @@
             const sectionText = section.textContent.toLowerCase();
 
             section.style.display = sectionText.includes(searchValue) ? "" : "none";
-
         });
-
     });
 
     // ACTIVE NAVIGATION LINK
@@ -38,9 +36,7 @@
 
             link.classList.add("active");
             nav.classList.remove("show");
-
         });
-
     });
 
     // SMOOTH SCROLLING
@@ -57,11 +53,8 @@
                 target.scrollIntoView({
                     behavior: "smooth"
                 });
-
             }
-
         });
-
     });
 
     // FORM SUBMISSION
@@ -76,5 +69,4 @@
         formNote.style.color = "green";
 
         messageForm.reset();
-
     });
